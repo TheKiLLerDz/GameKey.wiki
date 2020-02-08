@@ -10,7 +10,7 @@
 3. After creating the account u can lo into the app, now u can import your keys directly to it (No need to rewrite them => Go to the platfrom > Hover over the plus button > click import button select your txt/xlsx file & finishthe steps).
 
 ## Support or Contact
-Contact us at [gamekey@mail.com](gamekey@mail.com) for questions and we'll help you sort it out.
+Contact us at [gamekey@mail.com](mailto:gamekey@mail.com) for questions and we'll help you sort it out.
 
 ## Issues
-Find a bug or want to request a new feature? Please let us know by [submitting an issue](https://github.com/TheKiLLerDz/GameKey/issues), or contact us at [gamekey@mail.com](gamekey@mail.com).
+Find a bug or want to request a new feature? Please let us know by [submitting an issue](https://github.com/TheKiLLerDz/GameKey/issues), or contact us at [gamekey@mail.com](mailto:gamekey@mail.com).
