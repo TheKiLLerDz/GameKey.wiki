@@ -12,7 +12,7 @@
 ## Screenshots
 ![Logo](https://gamekeyapp.com/assets/images/Icon.png)
 ![LOGIN-UI](https://gamekeyapp.com/assets/images/screenshots/white-login.png)
-![LIGHT-UI](https://gamekeyapp.com/assets/images/screenshots/steam-plat-2.PNG)
+![LIGHT-UI](https://gamekeyapp.com/assets/images/screenshots/steam-plat.PNG)
 ![DARK-UI](https://gamekeyapp.com/assets/images/screenshots/home.PNG)
 
 ## Support or Contact
